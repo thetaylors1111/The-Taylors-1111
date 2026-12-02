@@ -96,14 +96,17 @@
   }
 
   .hero-mirror{
-    font-size: clamp(90px, 30vw, 260px);
-    top:6%; left:50%; transform:translateX(-50%);
-    opacity:0.9;
+    position:relative;
+    font-size: clamp(80px, 20vw, 170px);
+    line-height:0.85;
+    margin:0 auto 22px;
+    -webkit-text-stroke: 1px rgba(245,245,245,0.3);
+    z-index:2;
   }
   .hero-content{
     position:relative; z-index:2;
     width:100%;
-    padding: 0 24px 56px;
+    padding: 84px 24px 56px;
     text-align:center;
     color:var(--ivory);
   }
@@ -309,7 +312,7 @@
     text-align:center;
     position:relative;
   }
-  .rsvp-box .head{margin-bottom:16px;}
+  .rsvp-box .head{margin:0 auto 16px;}
   .btn{
     display:inline-block;
     margin-top:26px;
@@ -385,11 +388,11 @@
 
 <!-- HERO -->
 <section class="hero" style="padding:0; max-width:none;">
-  <div class="mirror-mark hero-mirror">11:11</div>
-  <div class="hero-content">
+    <div class="hero-content">
+    <div class="mirror-mark hero-mirror">11:11</div>
     <svg class="vinyl-record" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vinyl record">
       <defs>
-        <path id="vinylTextPathHero" d="M 120,120 m -58,0 a 58,58 0 1,1 116,0 a 58,58 0 1,1 -116,0"/>
+        <path id="vinylTextPathHero" d="M 120,120 m -52,0 a 52,52 0 1,1 104,0 a 52,52 0 1,1 -104,0"/>
         <radialGradient id="platinumDiscHero" cx="38%" cy="32%" r="75%">
           <stop offset="0%" stop-color="#F3E3C9"/><stop offset="45%" stop-color="#D9BC94"/><stop offset="78%" stop-color="#BE9C72"/><stop offset="100%" stop-color="#9C7A55"/>
         </radialGradient>
@@ -413,8 +416,8 @@
       </g>
       <circle cx="120" cy="120" r="62" fill="url(#rosegoldLabelHero)"/>
       <circle cx="120" cy="120" r="62" fill="none" stroke="#6E4F30" stroke-width="1" opacity="0.55"/>
-      <text font-family="'Cormorant Garamond', serif" font-size="9.5" font-weight="700" letter-spacing="3" fill="#1A1A1A">
-        <textPath href="#vinylTextPathHero" startOffset="0%">11.11.26 &#8226; KATINA &amp; MICHAEL &#8226; 12.12.26 &#8226;</textPath>
+      <text font-family="'Cormorant Garamond', serif" font-size="12" font-weight="700" fill="#1A1A1A">
+        <textPath href="#vinylTextPathHero" startOffset="0%" textLength="322" lengthAdjust="spacing">11.11.26 &#8226; KATINA &amp; MICHAEL &#8226; 12.12.26 &#8226;</textPath>
       </text>
       <circle cx="120" cy="120" r="21" fill="none" stroke="#1A1A1A" stroke-width="0.7" opacity="0.55"/>
       <circle cx="120" cy="120" r="3.2" fill="#1A1A1A"/>
@@ -447,8 +450,11 @@
     <span class="eyebrow kicker">Our Story</span>
     <h2 class="head">Reconnected through space and time.</h2>
     <p class="lede">Katina grew up in Bogue Chitto, Mississippi, and Michael grew up just down the road in Summit — two small towns, two different high schools. It took a party to finally put them in the same room, and somewhere between introductions and a T-Pain song, sparks flew. "Buy U A Drank" became ours before we even knew what it meant. It felt exactly like it should: like being reconnected across space and time.</p>
+    <p class="lede">We dated in high school, courting the way you do at that age, and on 11.11 we made it official. It was a date we would carry with us long after.</p>
     <p class="lede">Life took us in different directions for a season, but the connection never completely disappeared. Years later, when our paths crossed again, it felt less like a new beginning and more like picking up where we had left off.</p>
-    <p class="story-verse">"But the land you are crossing the Jordan to take possession of is a land of mountains and valleys that drink rain from heaven." — Deuteronomy 11:11 (NIV)</p>
+    <span class="eyebrow kicker" style="display:block; margin-top:56px;">11 · 11</span>
+    <p class="story-verse" style="margin-top:18px;">“But the land you are crossing the Jordan to take possession of is a land of mountains and valleys that drink rain from heaven.”</p>
+    <p class="eyebrow" style="margin-top:14px;">Deuteronomy 11:11 (NIV)</p>
   </div>
 
   <div class="timeline section-inner">
@@ -510,7 +516,7 @@
   <div class="section-inner center">
     <span class="eyebrow kicker">The Details</span>
     <h2 class="head">Two dates, one forever.</h2>
-    <p class="lede">We're marrying privately on 11.11 — a date, and a scripture, that means something to us. Then we'll celebrate with everyone we love the following month.</p>
+    <p class="lede">We said “I do” privately on 11.11 — a date, and a scripture, that means something to us. On 12.12, we're gathering for a small celebration with our closest family and friends.</p>
   </div>
 
   <div class="details-grid section-inner">
@@ -523,7 +529,7 @@
       <div class="detail-mark">12 · 12</div>
       <div class="detail-label">Ceremony &amp; Celebration</div>
       <div class="detail-sub">Saturday, December 12, 2026<br>The Mallard<br>3135 US-51, Summit, MS 39666</div>
-      <div class="detail-time">1:30 PM · By Invitation Only</div>
+      <div class="detail-time">1:30 PM · Invited Guests Only</div>
       <a class="map-btn" href="https://maps.google.com/?q=3135+US-51+Summit+MS+39666" target="_blank" rel="noopener">View Map</a>
     </div>
   </div>
@@ -533,11 +539,11 @@
 <section id="rsvp">
   <div class="section-inner center">
     <span class="eyebrow kicker">RSVP</span>
-    <h2 class="head">We can't wait to celebrate with you.</h2>
+    <h2 class="head">For those joining us on 12.12.</h2>
   </div>
   <div class="rsvp-box section-inner">
-    <div class="head" style="font-size:1.4rem;">Formal invitations with RSVP details for our 12.12 celebration are coming soon.</div>
-    <p class="lede">Save the date for now — 12.12.26 — and check back here as our plans come together.</p>
+    <div class="head" style="font-size:1.4rem;">Formal invitations with RSVP details are being sent to our invited guests.</div>
+    <p class="lede">Our celebration is intentionally small, so we weren't able to invite everyone we hold dear. If you didn't receive an invitation, please know you are very much in our hearts — and we're grateful you're celebrating this chapter with us from wherever you are.</p>
   </div>
 </section>
 
@@ -545,15 +551,24 @@
 <section id="registry">
   <div class="section-inner center">
     <span class="eyebrow kicker">Registry</span>
-    <h2 class="head">Your presence is the gift.</h2>
+    <h2 class="head">Your love is the gift.</h2>
   </div>
   <div class="registry-card section-inner">
-    <p class="lede" style="margin-top:0;">If you'd like to give us something to start our life together with, we've put together a registry on The Knot.</p>
+    <p class="lede" style="margin-top:0;">For those who have asked, our registry is on The Knot. A gift is never expected — your love and well wishes mean the most.</p>
     <a class="btn" href="https://www.theknot.com/us/katina-mcnulty-and-michael-taylor-2026-11-11/registry" target="_blank" rel="noopener">View Our Registry</a>
     <div style="margin-top:36px; padding-top:32px; border-top:1px solid var(--line); width:100%; max-width:480px;">
       <p class="eyebrow" style="margin-bottom:14px;">Gifts off our registry are welcome too</p>
-      <p class="lede" style="margin-top:0; font-size:0.92rem;">Cash donations are always appreciated — Apple Pay, Cash App <span style="color:var(--ivory)">$KatinaMcNulty</span>, or PayPal <span style="color:var(--ivory)">Katina McNulty</span>.</p>
+      <p class="lede" style="margin-top:0; font-size:0.92rem;">Cash gifts are welcome too — Apple Pay, Cash App <span style="color:var(--ivory)">$KatinaMcNulty</span>, or PayPal <span style="color:var(--ivory)">Katina McNulty</span>.</p>
     </div>
+  </div>
+</section>
+
+<!-- SCRIPTURE -->
+<section id="scripture" style="padding-top:40px; padding-bottom:72px;">
+  <div class="section-inner center">
+    <span class="eyebrow kicker">12 · 12</span>
+    <p class="story-verse" style="margin-top:18px;">“Rejoicing in hope; patient in tribulation; continuing instant in prayer.”</p>
+    <p class="eyebrow" style="margin-top:14px;">Romans 12:12 (KJV)</p>
   </div>
 </section>
 
