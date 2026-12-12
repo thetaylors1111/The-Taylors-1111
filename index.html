@@ -357,10 +357,15 @@
     letter-spacing:0.06em;
     color:rgba(245,245,245,0.58);
   }
+  .footer-light{position:relative; display:flex; flex-direction:column; align-items:center; margin-bottom:30px;}
+  footer:before{content:""; position:absolute; left:0; right:0; top:-220px; bottom:-60px; pointer-events:none; z-index:0; background:radial-gradient(ellipse 62% 50% at 50% 50%, rgba(255,255,255,0.11), rgba(255,255,255,0.05) 45%, rgba(255,255,255,0) 100%);}
+  .vinyl-record.footer-record{width:clamp(110px,26vw,150px); margin:0 auto 4px; position:relative; z-index:1;
+    filter:drop-shadow(0 16px 28px rgba(0,0,0,0.45));}
   footer .mirror-mark{
-    font-size:clamp(70px,22vw,180px);
-    bottom:-30px; left:50%; transform:translateX(-50%);
-    opacity:0.5;
+    position:relative; bottom:auto; left:auto; transform:none;
+    font-size:clamp(70px,22vw,170px); line-height:1.15; padding:0 .12em .04em;
+    opacity:1; z-index:1;
+    -webkit-text-stroke:1px rgba(245,245,245,0.3);
   }
 
   @media (max-width:720px){
@@ -444,9 +449,9 @@
         <path d="M14,22 C14,22 2,14 2,7 C2,3 5,1 8,1 C11,1 13,3 14,6 C15,3 17,1 20,1 C23,1 26,3 26,7 C26,14 14,22 14,22 Z" fill="none" stroke="#D6D7DA" stroke-width="1.6"/>
       </svg>
       <svg viewBox="0 0 30 40" xmlns="http://www.w3.org/2000/svg" aria-label="Broom">
-        <line x1="15" y1="2" x2="15" y2="25" stroke="#D6D7DA" stroke-width="1.8"/>
-        <path d="M6,26 Q15,21 24,26 L26,38 Q15,34 4,38 Z" fill="none" stroke="#D6D7DA" stroke-width="1.4" stroke-linejoin="round"/>
-        <path d="M9,27 L7,37 M12,26.5 L11,38 M18,26.5 L19,38 M21,27 L23,37" stroke="#D6D7DA" stroke-width="1" fill="none"/>
+        <line x1="15" y1="2" x2="15" y2="25" stroke="#C9AD8C" stroke-width="1.8"/>
+        <path d="M6,26 Q15,21 24,26 L26,38 Q15,34 4,38 Z" fill="none" stroke="#C9AD8C" stroke-width="1.4" stroke-linejoin="round"/>
+        <path d="M9,27 L7,37 M12,26.5 L11,38 M18,26.5 L19,38 M21,27 L23,37" stroke="#C9AD8C" stroke-width="1" fill="none"/>
       </svg>
     </div>
   </div>
@@ -603,7 +608,34 @@
 </section>
 
 <footer>
-  <div class="mirror-mark">12:12</div>
+  <div class="footer-light">
+    <svg class="vinyl-record footer-record" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Platinum vinyl record">
+      <defs>
+        <path id="vinylTextPathFooter" d="M 120,120 m -52,0 a 52,52 0 1,1 104,0 a 52,52 0 1,1 -104,0"/>
+        <radialGradient id="platinumDiscFooter" cx="38%" cy="32%" r="75%">
+          <stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="#E4E6EA"/><stop offset="78%" stop-color="#BFC2C8"/><stop offset="100%" stop-color="#8F9299"/>
+        </radialGradient>
+        <radialGradient id="platinumLabelFooter" cx="40%" cy="35%" r="70%">
+          <stop offset="0%" stop-color="#F4F5F7"/><stop offset="55%" stop-color="#C6C9CF"/><stop offset="100%" stop-color="#85888F"/>
+        </radialGradient>
+      </defs>
+      <circle cx="120" cy="120" r="118" fill="url(#platinumDiscFooter)" stroke="#7B7E85" stroke-width="1"/>
+      <g fill="none" stroke="#5E6168" opacity="0.4">
+        <circle cx="120" cy="120" r="108" stroke-width="0.6"/><circle cx="120" cy="120" r="100" stroke-width="0.6"/><circle cx="120" cy="120" r="92" stroke-width="0.6"/><circle cx="120" cy="120" r="84" stroke-width="0.6"/>
+      </g>
+      <g fill="none" stroke="#FFFFFF" opacity="0.7">
+        <circle cx="120" cy="120" r="104" stroke-width="0.8"/><circle cx="120" cy="120" r="96" stroke-width="0.8"/><circle cx="120" cy="120" r="88" stroke-width="0.8"/><circle cx="120" cy="120" r="80" stroke-width="0.8"/><circle cx="120" cy="120" r="72" stroke-width="0.8"/>
+      </g>
+      <circle cx="120" cy="120" r="62" fill="url(#platinumLabelFooter)"/>
+      <circle cx="120" cy="120" r="62" fill="none" stroke="#50535A" stroke-width="1" opacity="0.55"/>
+      <text font-family="'Cormorant Garamond', serif" font-size="12" font-weight="700" fill="#1A1A1A">
+        <textPath href="#vinylTextPathFooter" startOffset="0%" textLength="322" lengthAdjust="spacing">11.11.26 &#8226; KATINA &amp; MICHAEL &#8226; 12.12.26 &#8226;</textPath>
+      </text>
+      <circle cx="120" cy="120" r="21" fill="none" stroke="#1A1A1A" stroke-width="0.7" opacity="0.55"/>
+      <circle cx="120" cy="120" r="3.2" fill="#1A1A1A"/>
+    </svg>
+    <div class="mirror-mark">12:12</div>
+  </div>
   <div class="section-inner">
     <div class="names">Katina &amp; Michael</div>
     <div class="verse">November 11, 2026 · December 12, 2026 · Summit, Mississippi</div>
